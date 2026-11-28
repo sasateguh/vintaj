@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use vintaj, please cite it using the metadata in this file."
+type: software
+title: "vintaj: dated vintages of Malaysian official open data"
+abstract: >-
+  vintaj keeps dated copies (vintages) of Malaysian official open data so that researchers can see what a published number was
+  on any past date and which numbers were later revised. It captures the Bank Negara Malaysia open data portal every 3 hours
+  since 2026-11-28, builds row-level history, revision and version tables, verifies that every stored version can be rebuilt
+  exactly, and serves the data to AI assistants through a read-only MCP server with as-of queries.
+authors:
+  - family-names: Malib
+    given-names: Aiman
+    orcid: "https://orcid.org/0009-0000-1719-9800"
+    affiliation: "Sasa Teguh"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/sasateguh/vintaj"
+keywords:
+  - open-data
+  - malaysia
+  - real-time-data
+  - data-vintages
+  - revisions
+  - official-statistics
+  - mcp
+  - duckdb

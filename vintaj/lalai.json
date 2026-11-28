@@ -1,0 +1,64 @@
+{
+  "_nota": "Lalai pakej vintaj. Hos/projek menindih dengan config/vintaj.json (gabungan dalam) atau env VINTAJ_KONFIG.",
+  "sumber": {
+    "bnm": {
+      "nama": "data.bnm.gov.my (Bank Negara Malaysia open data)",
+      "aktif": true,
+      "katalog_url": "https://data.bnm.gov.my/data-catalogue",
+      "halaman_url": "https://data.bnm.gov.my/data-catalogue/{id}",
+      "fail_url": "https://data.bnm.gov.my/dataset/{id}.parquet",
+      "format": "parquet",
+      "atribusi": "Source: Bank Negara Malaysia",
+      "kenyataan_terma": "Data and information are subject to Terms of Use for BNM Datasets",
+      "terma_url": "https://data.bnm.gov.my/terms-of-use"
+    }
+  },
+  "http": {
+    "ejen": "Mozilla/5.0 (compatible; open-data-archiver/0.1)",
+    "tunda_saat": 1.0,
+    "tamat_saat": 120,
+    "cuba_semula": 3,
+    "tunda_cuba_semula_saat": 15,
+    "kod_cuba_semula": [
+      403,
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "kod_status_kekal": [
+      404,
+      410
+    ],
+    "_nota": "tunda 1 s: 0.4 s mencetuskan 403 Cloudflare pada 3/215 fail (28 Nov 2026). kod_status_kekal = peristiwa vintaj; ralat lain = sementara.",
+    "pemutus": {
+      "ralat_berturut": 6,
+      "rehat_saat": 300,
+      "_nota": "Cloudflare kadang menahan IP pusat data beberapa minit (diukur 29 Nov). Selepas N ralat sementara berturut: rehat sekali; masih disekat = henti larian, sambung larian seterusnya."
+    }
+  },
+  "simpan": {
+    "data_dir": "data",
+    "state_dir": "state",
+    "ruang_min_gb": 10
+  },
+  "meta": {
+    "selang_jam": 20
+  },
+  "amaran": {
+    "gagal_berturut": 3,
+    "notify": ""
+  },
+  "mcp": {
+    "cache_dir": "~/.cache/vintaj",
+    "segar_fail_minit": 60,
+    "segar_katalog_jam": 6,
+    "segar_meta_jam": 24,
+    "vintaj_url": "https://huggingface.co/datasets/sasateguh/vintaj-my/resolve/main/{sumber}/{laluan}",
+    "had_baris": 500,
+    "had_jadual": 8,
+    "had_saat": 30,
+    "had_memori": "2GB"
+  }
+}

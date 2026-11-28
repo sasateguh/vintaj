@@ -1,0 +1,27 @@
+{
+ "upload_type": "software",
+ "title": "vintaj: dated vintages of Malaysian official open data",
+ "description": "vintaj keeps dated copies (vintages) of Malaysian official open data so that researchers can see what a published number was on any past date and which numbers were later revised. It captures every dataset file of the Bank Negara Malaysia open data portal (data.bnm.gov.my, 215 datasets) with conditional HTTP requests every 3 hours since 2026-11-28, builds a row-level history table with first-seen and replaced-at timestamps, a revision table (old and new value for the same key) and a version index, checks that every stored version can be rebuilt exactly from the history, and serves the data to AI assistants through a read-only MCP server with as-of queries. Source of the archived data: Bank Negara Malaysia; the project is not affiliated with or endorsed by Bank Negara Malaysia.",
+ "creators": [
+  {
+   "name": "Malib, Aiman",
+   "orcid": "0009-0000-1719-9800",
+   "affiliation": "Sasa Teguh"
+  }
+ ],
+ "version": "0.1.0",
+ "license": "MIT",
+ "access_right": "open",
+ "keywords": [
+  "open-data",
+  "malaysia",
+  "real-time-data",
+  "data-vintages",
+  "revisions",
+  "official-statistics",
+  "central-bank",
+  "nowcasting",
+  "mcp",
+  "duckdb"
+ ]
+}

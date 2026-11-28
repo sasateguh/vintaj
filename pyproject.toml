@@ -1,0 +1,30 @@
+[project]
+name = "vintaj"
+version = "0.1.0"
+description = "Dated vintages of Malaysian official open data: archiver, as-of queries, revision tables and an MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Aiman Malib" }]
+keywords = ["open-data", "malaysia", "vintages", "real-time-data", "revisions", "nowcasting", "mcp", "duckdb"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Office/Business :: Financial",
+]
+dependencies = []
+
+[project.optional-dependencies]
+sejarah = ["duckdb>=1.1"]
+mcp = ["duckdb>=1.1", "mcp>=1.2"]
+
+[project.scripts]
+vintaj = "vintaj.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vintaj"]
