@@ -5,6 +5,7 @@
   sejarah [--sumber bnm] [--id X ...]                            bina sejarah SCD2 + revisi bertambah (perlu duckdb)
   sahkan  [--sumber bnm] [--id X ...]                            bina semula setiap versi dari sejarah, banding objek asal
   mcp     [--arkib] [--sumber bnm]                               pelayan MCP stdio (perlu pip install 'vintaj[mcp]')
+  pakej   --keluar DIR [--templat F] [--statik D]                pakej set data terbitan (sahkan dahulu; kad dijana dari data)
 """
 
 from __future__ import annotations
@@ -66,6 +67,11 @@ def main(argv: list[str] | None = None) -> int:
     m = sub.add_parser("mcp", help="pelayan MCP (stdio)")
     m.add_argument("--sumber", default="bnm")
     m.add_argument("--arkib", action="store_true", help="baca arkib tempatan, bukan portal + set data terbitan")
+    pk = sub.add_parser("pakej", help="bina pakej set data terbitan")
+    pk.add_argument("--sumber", default="bnm")
+    pk.add_argument("--keluar", required=True)
+    pk.add_argument("--templat", help="templat kad README dengan {{kunci}}")
+    pk.add_argument("--statik", help="folder fail statik disalin ke akar pakej (LICENSE, CITATION.cff, .zenodo.json)")
     a = ap.parse_args(argv)
     k = konfig.muat()
     if a.arahan == "tangkap":
@@ -81,6 +87,18 @@ def main(argv: list[str] | None = None) -> int:
             print(f"vintaj: perlu pakej mcp + duckdb — pip install 'vintaj[mcp]' ({e})", file=sys.stderr)
             return 3
         mcp_server.jalan(k, arkib=a.arkib, sumber=a.sumber)
+        return 0
+    if a.arahan == "pakej":
+        import shutil
+        from pathlib import Path
+        from . import pakej
+        keluar = Path(a.keluar).expanduser()
+        keluar.mkdir(parents=True, exist_ok=True)
+        pakej.bina(k, keluar, a.sumber, templat=Path(a.templat) if a.templat else None)
+        if a.statik:
+            for p in Path(a.statik).iterdir():
+                if p.is_file():
+                    shutil.copy2(p, keluar / p.name)
         return 0
     if a.arahan in ("sejarah", "sahkan"):
         try:

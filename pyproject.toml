@@ -1,6 +1,6 @@
 [project]
 name = "vintaj"
-version = "0.1.0"
+version = "0.1.1"
 description = "Dated vintages of Malaysian official open data: archiver, as-of queries, revision tables and an MCP server"
 readme = "README.md"
 requires-python = ">=3.10"

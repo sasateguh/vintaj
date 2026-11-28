@@ -1,0 +1,12 @@
+Vintaj MY: terms and licence
+
+1. Dataset values (the columns of each table that come from data.bnm.gov.my) are published by Bank Negara Malaysia and
+   are subject to the Terms of Use for BNM Datasets: https://data.bnm.gov.my/terms-of-use
+   Source: Bank Negara Malaysia. Data and information are subject to Terms of Use for BNM Datasets.
+   This dataset is not affiliated with or endorsed by Bank Negara Malaysia.
+
+2. Everything created by this project (the vintaj_dari and vintaj_hingga timestamps, the revision, version and catalogue
+   tables, the logs and the documentation) is licensed under the Creative Commons Attribution 4.0 International licence
+   (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+   Copyright (c) 2026 Aiman Malib (Sasa Teguh)

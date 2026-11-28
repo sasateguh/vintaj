@@ -9,7 +9,7 @@
    "affiliation": "Sasa Teguh"
   }
  ],
- "version": "0.1.0",
+ "version": "0.1.1",
  "license": "MIT",
  "access_right": "open",
  "keywords": [
@@ -23,5 +23,13 @@
   "nowcasting",
   "mcp",
   "duckdb"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://huggingface.co/datasets/sasateguh/vintaj-my",
+   "relation": "isSupplementedBy",
+   "scheme": "url",
+   "resource_type": "dataset"
+  }
  ]
 }

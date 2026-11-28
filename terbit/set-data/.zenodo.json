@@ -1,0 +1,40 @@
+{
+ "upload_type": "dataset",
+ "title": "Vintaj MY: dated vintages of Malaysian monetary and financial statistics",
+ "description": "Every version of every dataset on the Bank Negara Malaysia open data portal (data.bnm.gov.my, 215 datasets on interest rates, exchange rates, money and credit, payments, insurance and takaful, government finance and external debt), captured every 3 hours since 2026-11-28 21:47 UTC. Each table keeps the dataset's columns plus the time each row was first seen and the time it was replaced or removed, so the data can be queried as it stood at any past time. The release also holds a revision table (old and new value for the same key), a version index with the SHA-256 of each original file and the server Last-Modified time, the portal catalogue, dataset definitions with units and glossary, and logs of every capture run. Every stored version is rebuilt from the history and checked against the original file before release. Source of the dataset values: Bank Negara Malaysia; data and information are subject to the Terms of Use for BNM Datasets (https://data.bnm.gov.my/terms-of-use). Not affiliated with or endorsed by Bank Negara Malaysia. Tables and logs created by this project: CC BY 4.0.",
+ "creators": [
+  {
+   "name": "Malib, Aiman",
+   "orcid": "0009-0000-1719-9800",
+   "affiliation": "Sasa Teguh"
+  }
+ ],
+ "version": "2026.11.29",
+ "license": "other-at",
+ "access_right": "open",
+ "keywords": [
+  "official-statistics",
+  "real-time-data",
+  "data-vintages",
+  "revisions",
+  "malaysia",
+  "central-bank",
+  "time-series",
+  "monetary-statistics",
+  "nowcasting"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://huggingface.co/datasets/sasateguh/vintaj-my",
+   "relation": "isIdenticalTo",
+   "scheme": "url",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/sasateguh/vintaj",
+   "relation": "isCompiledBy",
+   "scheme": "url",
+   "resource_type": "software"
+  }
+ ]
+}

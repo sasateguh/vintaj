@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Vintaj MY, please cite it using the metadata in this file."
+type: dataset
+title: "Vintaj MY: dated vintages of Malaysian monetary and financial statistics"
+abstract: >-
+  Every version of every dataset on the Bank Negara Malaysia open data portal (data.bnm.gov.my, 215 datasets), captured
+  every 3 hours since 2026-11-28, with the time each row was first seen and the time it was replaced or removed, a revision
+  table (old and new value for the same key), a version index and the dataset definitions. Every stored version is rebuilt
+  from the history and checked against the original file before release. Source of the dataset values: Bank Negara
+  Malaysia; not affiliated with or endorsed by Bank Negara Malaysia.
+authors:
+  - family-names: Malib
+    given-names: Aiman
+    orcid: "https://orcid.org/0009-0000-1719-9800"
+    affiliation: "Sasa Teguh"
+version: "2026.11.29"
+date-released: "2026-11-29"
+url: "https://huggingface.co/datasets/sasateguh/vintaj-my"
+repository-code: "https://github.com/sasateguh/vintaj"
+keywords:
+  - official-statistics
+  - real-time-data
+  - data-vintages
+  - revisions
+  - malaysia
+  - central-bank
+  - time-series

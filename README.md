@@ -13,8 +13,10 @@ as it was known at the time (real-time data), which ALFRED provides for United S
 existed for Malaysia, and it cannot be rebuilt later: a version that nobody saved is gone.
 
 vintaj starts that record with the open data portal of Bank Negara Malaysia ([data.bnm.gov.my](https://data.bnm.gov.my), 215
-datasets on monetary, financial and economic statistics). The first capture was taken on 2026-11-28 at 21:50 UTC, and the portal
-is checked every 3 hours since.
+datasets on monetary, financial and economic statistics). The first capture was taken on 2026-11-28 at 21:47 UTC, and the portal
+is checked every 3 hours since. The archive is published as the dataset
+[Vintaj MY](https://huggingface.co/datasets/sasateguh/vintaj-my), with a short data descriptor (English and Malay PDF) in the
+`kertas/` folder of the dataset.
 
 ## What is recorded
 
@@ -46,7 +48,11 @@ vintaj tangkap      # capture: catalogue, every dataset file (conditional GET), 
 vintaj sejarah      # build the history and revision tables from the captures
 vintaj sahkan       # rebuild every stored version from the history and compare it with the original file
 vintaj status
+vintaj pakej --keluar out/ --templat terbit/kad-set-data.md --statik terbit/set-data   # build a release of the dataset
 ```
+
+The numbers in the dataset card and in the data descriptor are generated from the release files (`kertas/ukur.py`,
+`kertas/bina.py`).
 
 `tangkap` uses the Python standard library only, so captures continue even when other packages are missing. Defaults (sources,
 URLs, delay between requests, retry codes, disk guard, MCP limits) live in `vintaj/lalai.json`; override any of them with a JSON
@@ -110,7 +116,9 @@ Syarikat. Rekod sebegini belum wujud untuk Malaysia, dan ia tidak boleh dibina s
 sudah hilang.
 
 vintaj memulakan rekod itu dengan portal data terbuka Bank Negara Malaysia (data.bnm.gov.my, 215 dataset statistik monetari,
-kewangan dan ekonomi). Tangkapan pertama diambil pada 2026-11-28 jam 21:50 UTC, dan portal disemak setiap 3 jam sejak itu.
+kewangan dan ekonomi). Tangkapan pertama diambil pada 2026-11-28 jam 21:47 UTC, dan portal disemak setiap 3 jam sejak itu. Arkib diterbitkan
+sebagai set data Vintaj MY (huggingface.co/datasets/sasateguh/vintaj-my) berserta deskriptor data ringkas (PDF Inggeris dan
+Melayu).
 
 **Apa yang direkod.** Setiap versi setiap fail dataset, definisi dataset (medan, glosari, metodologi, status) dan perubahan
 katalog. Jadual `sejarah` memberi setiap baris masa mula dilihat (`vintaj_dari`) dan masa digantikan atau dibuang
